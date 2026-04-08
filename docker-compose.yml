@@ -1,0 +1,10 @@
+services:
+  db:
+    image: postgres:17
+    container_name: rgr-db-linux
+    environment:
+      POSTGRES_USER: user_admin
+      POSTGRES_PASSWORD: password123
+      POSTGRES_DB: my_rgr_database
+    ports:
+      - "5432:5432"
